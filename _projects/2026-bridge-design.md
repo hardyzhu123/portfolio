@@ -61,7 +61,7 @@ The max deflection experienced is multiple orders of magnitude smaller than the 
 The final requirement for the problem was finding the self-weight of the truss members in my design verification. My bridge setup has 13 members on each side, so 26 total. I calculated the minimum radii to be 25.98 mm earlier and the density of my material chosen is 7860 kg/m^3. Applying the proper formulas, I found the weight per member to be 50kg, and the weight of my entire bridge is 1300kg. 
 
 
-![Material Selection]（{{ "/assets/images/I11.png" | relative_url }}
+![Material Selection]({{ "/assets/images/I11.png" | relative_url }})
 
 Future Optimizations
 - Weight Optimization :** Because our current design is stiffness- and buckling-governed with an effective factor of safety far exceeding the minimum requirement of 2, switching from solid rods to hollow cylindrical tubes would maintain the moment of inertia against buckling while greatly reducing mass. 
