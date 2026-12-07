@@ -9,6 +9,7 @@
 # Site Settings
 title                    : Hardy Zhu
 name                     : Hardy Zhu
+baseurl: "/portfolio"
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
 description              : "Mechanical engineering student at Cornell Duffield Engineering."
