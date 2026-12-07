@@ -62,3 +62,7 @@ The final requirement for the problem was finding the self-weight of the truss m
 
 
 ![Material Selection]（{{ "/assets/images/I11.png" | relative_url }}
+
+Future Optimizations
+- Weight Optimization :** Because our current design is stiffness- and buckling-governed with an effective factor of safety far exceeding the minimum requirement of 2, switching from solid rods to hollow cylindrical tubes would maintain the moment of inertia against buckling while greatly reducing mass. 
+-Zero Force members can be downsized to furthe rminimize material usage
